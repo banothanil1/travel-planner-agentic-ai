@@ -61,7 +61,7 @@ def flight_agent(state:TravelState)->dict:
 
 def hotel_agent(state:TravelState)->dict:
     """this agent is responsible for taking the user query and return the hotel details along with updated messages"""
-    query = f"Best hotel for {state["user_query"]}"
+    query = f"Best hotel for {state['user_query']}"
     query = query.lower().strip()
     flight_results = tavily_search(query)
     return {
