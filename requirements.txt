@@ -7,6 +7,7 @@ psycopg[binary]==3.3.4
 psycopg_pool==3.3.1
 python-dotenv==1.2.2
 tavily-python==0.7.24
+langchain-google-genai
 requests==2.34.2
 langgraph-checkpoint-postgres==3.1.0
 airportsdata==20260315
@@ -14,4 +15,5 @@ pycountry==26.2.16
 fastapi==0.136.3
 uvicorn==0.48.0
 jinja2==3.1.6
+langchain-google-genai==4.6.1
 rich
